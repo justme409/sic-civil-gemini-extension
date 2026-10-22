@@ -1,0 +1,12 @@
+{
+  "name": "sic-civil",
+  "version": "0.3.0",
+  "description": "Civil: ask about your SI Civil civil construction tenders and projects: estimates, ITPs and hold points, method statements and SWMS, the programme, lots and risks.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "sic-civil": {
+      "httpUrl": "https://mcp.sicivil.com/mcp",
+      "oauth": { "enabled": true, "scopes": ["aipe"] }
+    }
+  }
+}
