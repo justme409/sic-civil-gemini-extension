@@ -1,7 +1,7 @@
 {
   "name": "sic-civil",
-  "version": "0.3.0",
-  "description": "Civil: ask about your SI Civil civil construction tenders and projects: estimates, ITPs and hold points, method statements and SWMS, the programme, lots and risks.",
+  "version": "0.4.0",
+  "description": "Civil: open interactive 3D models, payment claims, programme Gantt charts, estimates, ITPs and hold points, SWMS, lots, risks, and initial tender uploads from SI Civil.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "sic-civil": {
